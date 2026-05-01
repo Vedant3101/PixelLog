@@ -269,4 +269,4 @@ function MovieDetail({
   );
 }
 
-export default MovieDetail;
+export default MovieDetai

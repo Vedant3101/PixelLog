@@ -507,5 +507,4 @@ export function getTmdbProfileUrl(profilePath: string) {
 }
 
 export function getTmdbLogoUrl(logoPath: string) {
-  return `${LOGO_BASE_URL}${logoPath}`;
-}
+  return `${LOGO_BASE_URL}${logoPath
