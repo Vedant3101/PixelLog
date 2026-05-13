@@ -111,4 +111,4 @@ function Header({
   );
 }
 
-expor
+export default Header;
